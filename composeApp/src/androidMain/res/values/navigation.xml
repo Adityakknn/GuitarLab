@@ -1,0 +1,21 @@
+<resources>
+    <string name="home">Beranda</string>
+    <string name="learn">Belajar</string>
+    <string name="practice">Latihan</string>
+    <string name="tools">Alat</string>
+    <string name="activity_progress">Progres</string>
+    <string name="daily_target">Target harian · %1$d menit</string>
+    <string name="continue_lesson">Lanjut belajar</string>
+    <string name="review">Ulangi pelajaran</string>
+    <string name="no_completed">Belum ada pelajaran selesai.</string>
+    <string name="completed_lessons">Pelajaran selesai</string>
+    <string name="note_finder">Cari nada · setelan standar</string>
+    <string name="string_number">Senar %1$d</string>
+    <string name="fret">Fret %1$d</string>
+    <string name="note_quiz">Kenali nada pada fret</string>
+    <string name="quiz_prompt">Pada setelan standar, nada apa yang ada di senar %1$d fret %2$d?</string>
+    <string name="quiz_correct">Benar. Nada di posisi ini adalah %1$s.</string>
+    <string name="quiz_retry">Coba lagi. Mulailah dari %1$s dan hitung satu seminada untuk setiap fret.</string>
+    <string name="next_position">Posisi berikutnya</string>
+    <string name="all_complete">Semua pelajaran yang tersedia sudah selesai.</string>
+</resources>

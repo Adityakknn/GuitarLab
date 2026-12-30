@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "lessons": [
+    {
+      "id": "open-strings",
+      "title": "Meet the six strings",
+      "body": "Pluck each open string. In standard tuning, strings 6 to 1 are E, A, D, G, B and E. Say each number and note name before you pluck.",
+      "question": "Which note does string 5 play?",
+      "choices": [
+        "D",
+        "A",
+        "B"
+      ],
+      "answer": 1,
+      "hint": "Start at the thickest string. String 5 is next to it.",
+      "objective": "Name all six open strings from string 6 to string 1.",
+      "estimatedMinutes": 3,
+      "prerequisites": []
+    },
+    {
+      "id": "fretting",
+      "title": "Fret a clear note",
+      "body": "Press string 1 between the nut and the first fret wire, close to the wire. Pluck and ease off until the note buzzes. Add just enough pressure to make the note clear again.",
+      "question": "Where should your fingertip land?",
+      "choices": [
+        "On the fret wire",
+        "Just behind the fret wire",
+        "On the nut"
+      ],
+      "answer": 1,
+      "hint": "Leave the wire free to touch the string. Move your finger slightly toward the nut from the target wire.",
+      "objective": "Find a finger position that gives a clear note at the first fret.",
+      "estimatedMinutes": 4,
+      "prerequisites": []
+    },
+    {
+      "id": "e-minor",
+      "title": "Play E minor",
+      "body": "Fret strings 5 and 4 at fret 2 with separate fingers. Leave the other four strings open. Pluck all six strings individually. If an adjacent string is muted, arch your finger and try again.",
+      "question": "Which strings are fretted in this Em shape?",
+      "choices": [
+        "Strings 6 and 5",
+        "Strings 4 and 3",
+        "Strings 5 and 4"
+      ],
+      "answer": 2,
+      "hint": "Find the A and D strings between low E and G.",
+      "objective": "Form E minor and check each string individually.",
+      "estimatedMinutes": 5,
+      "prerequisites": [
+        "open-strings",
+        "fretting"
+      ]
+    }
+  ]
+}

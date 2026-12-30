@@ -1,0 +1,16 @@
+<resources>
+    <string name="chord_library">Chord library</string>
+    <string name="pick_chord">Select chord · %1$s</string>
+    <string name="shape_number">Shape %1$d · %2$s</string>
+    <string name="notes_formula">Notes %1$s · Formula %2$s</string>
+    <string name="related_chords">Related chords</string>
+    <string name="diagram_key">× muted · ○ open · 1 index, 2 middle, 3 ring, 4 little finger</string>
+    <string name="muted_string">String %1$d muted</string>
+    <string name="open_string">String %1$d open</string>
+    <string name="pressed_string">String %1$d fret %2$d finger %3$d</string>
+    <string name="play_chord">Hear chord</string>
+    <string name="playing_chord">Playing chord…</string>
+    <string name="preview_failed">Audio playback unavailable.</string>
+    <string name="chord_easy">Beginner</string>
+    <string name="chord_medium">Intermediate</string>
+</resources>

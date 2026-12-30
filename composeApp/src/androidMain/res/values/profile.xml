@@ -1,0 +1,29 @@
+<resources>
+    <string name="setup">Atur latihan</string>
+    <string name="settings">Pengaturan</string>
+    <string name="level">Tingkat bermain</string>
+    <string name="guitar">Jenis gitar</string>
+    <string name="hand">Tangan untuk memetik</string>
+    <string name="goal">Target harian</string>
+    <string name="interests">Minat musik</string>
+    <string name="language">Bahasa aplikasi</string>
+    <string name="save">Simpan</string>
+    <string name="skip">Lewati</string>
+    <string name="cancel">Batal</string>
+    <string name="device">Ikuti perangkat</string>
+    <string name="beginner">Pemula</string>
+    <string name="intermediate">Menengah</string>
+    <string name="advanced">Mahir</string>
+    <string name="acoustic">Akustik</string>
+    <string name="classical">Klasik</string>
+    <string name="electric">Elektrik</string>
+    <string name="right_hand">Kanan</string>
+    <string name="left_hand">Kiri</string>
+    <string name="chords">Akor</string>
+    <string name="melody">Melodi</string>
+    <string name="rhythm">Ritme</string>
+    <string name="fingerstyle">Fingerstyle</string>
+    <string name="minutes">%1$d menit</string>
+    <string name="indonesian">Bahasa Indonesia</string>
+    <string name="english">English</string>
+</resources>

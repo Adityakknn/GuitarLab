@@ -1,0 +1,21 @@
+<resources>
+    <string name="home">Home</string>
+    <string name="learn">Learn</string>
+    <string name="practice">Practice</string>
+    <string name="tools">Tools</string>
+    <string name="activity_progress">Progress</string>
+    <string name="daily_target">Daily goal · %1$d minutes</string>
+    <string name="continue_lesson">Continue learning</string>
+    <string name="review">Review lesson</string>
+    <string name="no_completed">No completed lessons yet.</string>
+    <string name="completed_lessons">Completed lessons</string>
+    <string name="note_finder">Note finder · standard tuning</string>
+    <string name="string_number">String %1$d</string>
+    <string name="fret">Fret %1$d</string>
+    <string name="note_quiz">Name the fretboard note</string>
+    <string name="quiz_prompt">In standard tuning, which note is on string %1$d at fret %2$d?</string>
+    <string name="quiz_correct">Correct. This position plays %1$s.</string>
+    <string name="quiz_retry">Try again. Start at %1$s and count one semitone per fret.</string>
+    <string name="next_position">Next position</string>
+    <string name="all_complete">All available lessons are complete.</string>
+</resources>

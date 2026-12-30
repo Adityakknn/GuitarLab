@@ -1,0 +1,11 @@
+<resources>
+    <string name="metro">Metronom</string>
+    <string name="bpm_value">%1$d BPM</string>
+    <string name="tap_tempo">Ketuk tempo</string>
+    <string name="meter_value">Birama %1$d/4</string>
+    <string name="subdivision_value">%1$d bunyi per ketukan</string>
+    <string name="beat_value">Ketukan %1$d dari %2$d</string>
+    <string name="start_click">Mulai metronom</string>
+    <string name="stop_click">Hentikan metronom</string>
+    <string name="tool_select">Pilih alat · %1$s</string>
+</resources>

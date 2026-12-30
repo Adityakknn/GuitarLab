@@ -1,0 +1,16 @@
+<resources>
+    <string name="chord_library">Pustaka akor</string>
+    <string name="pick_chord">Pilih akor · %1$s</string>
+    <string name="shape_number">Bentuk %1$d · %2$s</string>
+    <string name="notes_formula">Nada %1$s · Rumus %2$s</string>
+    <string name="related_chords">Akor terkait</string>
+    <string name="diagram_key">× senar dibisukan · ○ senar terbuka · 1 telunjuk, 2 tengah, 3 manis, 4 kelingking</string>
+    <string name="muted_string">Senar %1$d dibisukan</string>
+    <string name="open_string">Senar %1$d terbuka</string>
+    <string name="pressed_string">Senar %1$d fret %2$d jari %3$d</string>
+    <string name="play_chord">Dengarkan akor</string>
+    <string name="playing_chord">Memutar akor…</string>
+    <string name="preview_failed">Audio tidak dapat diputar.</string>
+    <string name="chord_easy">Tingkat pemula</string>
+    <string name="chord_medium">Tingkat menengah</string>
+</resources>

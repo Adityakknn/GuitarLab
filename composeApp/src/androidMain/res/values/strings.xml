@@ -1,0 +1,10 @@
+<resources>
+    <string name="lesson_path">Dasar gitar</string>
+    <string name="progress">%1$d dari %2$d pelajaran selesai</string>
+    <string name="back">Kembali ke pelajaran</string>
+    <string name="correct">Benar. Pelajaran selesai.</string>
+    <string name="completed">Selesai</string>
+    <string name="unavailable">Materi pelajaran gagal dimuat.</string>
+    <string name="lesson_asset">lessons.v2.json</string>
+    <string name="requires_lesson">Selesaikan dahulu: %1$s</string>
+</resources>

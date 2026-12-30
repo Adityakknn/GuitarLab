@@ -1,0 +1,10 @@
+<resources>
+    <string name="lesson_path">Guitar foundations</string>
+    <string name="progress">%1$d of %2$d lessons complete</string>
+    <string name="back">Back to lessons</string>
+    <string name="correct">Correct. Lesson complete.</string>
+    <string name="completed">Complete</string>
+    <string name="unavailable">The lessons could not be loaded.</string>
+    <string name="lesson_asset">lessons.en.v2.json</string>
+    <string name="requires_lesson">Complete first: %1$s</string>
+</resources>

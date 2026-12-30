@@ -1,0 +1,56 @@
+{
+  "version": 2,
+  "lessons": [
+    {
+      "id": "open-strings",
+      "title": "Mengenal enam senar",
+      "body": "Petik senar terbuka satu per satu. Pada setelan standar, urutan dari senar 6 ke 1 adalah E, A, D, G, B, E. Sebutkan nomor dan nama setiap senar sebelum memetiknya.",
+      "question": "Senar nomor 5 menghasilkan nada apa?",
+      "choices": [
+        "D",
+        "A",
+        "B"
+      ],
+      "answer": 1,
+      "hint": "Mulai dari senar paling tebal. Senar kelima berada tepat di sebelahnya.",
+      "objective": "Sebutkan nama keenam senar terbuka dari senar 6 ke senar 1.",
+      "estimatedMinutes": 3,
+      "prerequisites": []
+    },
+    {
+      "id": "fretting",
+      "title": "Menekan senar dengan bersih",
+      "body": "Tekan senar 1 di ruang antara nut dan kawat fret pertama, dekat kawat itu. Petik, lalu kurangi tekanan sedikit demi sedikit sampai nada mulai berdengung. Tambah tekanan secukupnya agar bunyi kembali bersih.",
+      "question": "Di mana ujung jari ditempatkan?",
+      "choices": [
+        "Di atas kawat fret",
+        "Di belakang kawat fret, dekat kawat",
+        "Di atas nut"
+      ],
+      "answer": 1,
+      "hint": "Kawat fret harus bebas menyentuh senar. Geser jari sedikit ke arah nut dari kawat yang dituju.",
+      "objective": "Temukan posisi jari yang menghasilkan nada bersih pada fret pertama.",
+      "estimatedMinutes": 4,
+      "prerequisites": []
+    },
+    {
+      "id": "e-minor",
+      "title": "Memainkan E minor",
+      "body": "Tekan senar 5 dan 4 pada fret 2 dengan dua jari. Biarkan keempat senar lain terbuka. Petik keenam senar satu per satu. Jika senar tetangga teredam, lengkungkan jari dan ulangi perlahan.",
+      "question": "Senar mana yang ditekan pada fret 2 untuk bentuk Em ini?",
+      "choices": [
+        "Senar 6 dan 5",
+        "Senar 4 dan 3",
+        "Senar 5 dan 4"
+      ],
+      "answer": 2,
+      "hint": "Mulai dari senar A dan D. Keduanya berada di antara senar E rendah dan senar G.",
+      "objective": "Bentuk akor E minor dan periksa bunyi setiap senar.",
+      "estimatedMinutes": 5,
+      "prerequisites": [
+        "open-strings",
+        "fretting"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,4 @@
+# Rancangan mesin audio
+Belum ada pengambilan audio. Fitur tuner mendatang harus meminta izin saat dibuka, membaca PCM melalui AudioRecord di luar thread UI, dan menghentikan serta melepas input saat layar ditutup atau aplikasi masuk latar. UI perlu membedakan izin ditolak, tidak ada sinyal, serta nada terukur.
+
+Pratinjau merender nada senar dari bentuk akor dalam PCM mono 22.050 Hz dengan attack dan release singkat. Metronom merender satu birama dengan setiap pulsa ditempatkan pada indeks sampel absolut yang dibulatkan. AudioTrack MODE_STATIC mengulang birama. Tampilan membaca playback head untuk mengetahui ketukan. Pembuatan PCM berjalan pada Dispatchers.Default dan penulisan buffer pada Dispatchers.IO. Komponen menghentikan pemutaran ketika fokus jendela hilang atau layar alat ditinggalkan.

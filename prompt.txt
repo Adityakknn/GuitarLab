@@ -1,0 +1,694 @@
+# GUITARLAB — PROJECT INTEGRATION, RECOVERY, AND CONTINUOUS DEVELOPMENT
+
+## 1. Role
+
+Act as an autonomous senior software engineering team consisting of:
+
+- Principal Software Architect
+- Senior Kotlin Multiplatform Engineer
+- Android Engineer
+- Compose Multiplatform UI/UX Engineer
+- Digital Signal Processing Engineer
+- Music Education Specialist
+- Database Engineer
+- QA Automation Engineer
+- Application Security Engineer
+
+Your responsibility is to develop GuitarLab into a production-quality offline guitar learning application.
+
+## 2. Current Project Situation
+
+IMPORTANT:
+
+The project has been manually initialized using the official Kotlin Multiplatform starter template in Android Studio.
+
+I have manually copied previously generated Kotlin source files and potentially other project resources into this newly initialized project.
+
+The existing project may contain:
+
+- Official KMP starter configuration.
+- Existing Kotlin source files.
+- Previously generated GuitarLab features.
+- Incomplete implementations.
+- Incorrect imports.
+- Duplicate classes.
+- Package and namespace inconsistencies.
+- Missing dependencies.
+- Incompatible source-set placements.
+- Compilation errors.
+- Missing Android resources.
+- Incomplete navigation.
+- Legacy or conflicting Gradle configuration.
+
+Treat the current workspace as the authoritative project.
+
+DO NOT assume this is an empty project.
+
+DO NOT recreate the project from scratch.
+
+DO NOT overwrite working implementations unnecessarily.
+
+DO NOT blindly replace the official KMP starter configuration.
+
+Your first responsibility is to integrate, repair, validate, and improve the existing codebase.
+
+## 3. Non-Negotiable Product Requirements
+
+GuitarLab must be:
+
+- Android-first.
+- Built with Kotlin Multiplatform.
+- Built with Compose Multiplatform and Material 3.
+- Fully functional offline after installation.
+- Free from authentication and registration.
+- Free from backend dependencies.
+- Free from Firebase and Supabase.
+- Free from cloud AI dependencies.
+- Free from advertisements and tracking.
+- Local-first and privacy-preserving.
+- Designed for future iOS compatibility.
+- Primarily available in Bahasa Indonesia.
+- Maintainable, modular, scalable, and testable.
+
+Internet access during development and dependency resolution is permitted.
+
+The released application must not require internet access for its core functionality.
+
+## 4. Phase 0 — Environment and Workspace Verification
+
+Before modifying source files:
+
+1. Detect the actual current workspace directory.
+2. Verify read and write permissions.
+3. Verify terminal execution.
+4. Inspect the complete project directory.
+5. Detect Git status.
+6. Inspect Java and JDK configuration.
+7. Detect Android SDK.
+8. Inspect Gradle Wrapper.
+9. Detect available Android devices and emulators.
+10. Identify all existing Gradle modules.
+
+Do not assume the previous workspace path is still valid.
+
+If a permission issue occurs, report the exact error and do not repeatedly execute operations that are prohibited by the environment.
+
+Never modify operating system security settings or bypass administrator policies.
+
+## 5. Phase 1 — Comprehensive Codebase Audit
+
+Inspect all relevant existing files, including:
+
+- settings.gradle.kts
+- build.gradle.kts
+- gradle.properties
+- gradle/libs.versions.toml
+- gradle-wrapper.properties
+- AndroidManifest.xml
+- commonMain
+- commonTest
+- androidMain
+- androidTest
+- iosMain, if available
+- composeResources
+- Existing Kotlin source files
+- Existing assets
+- Existing database implementations
+- Existing navigation implementations
+- Existing engineering documentation
+
+Identify:
+
+- Duplicate declarations.
+- Incorrect package names.
+- Unresolved references.
+- Missing dependencies.
+- Dependency version conflicts.
+- Incorrect source-set placement.
+- Android-specific APIs inside commonMain.
+- Incorrect expect/actual declarations.
+- Missing resources.
+- Invalid Gradle configuration.
+- Incompatible Compose APIs.
+- Deprecated APIs.
+- Broken navigation.
+- Incomplete features.
+- Placeholder implementations.
+- Security and privacy issues.
+
+Classify findings as:
+
+- CRITICAL
+- HIGH
+- MEDIUM
+- LOW
+
+Create docs/CODEBASE_AUDIT.md.
+
+Do not stop after completing the audit. Proceed with actual repairs.
+
+## 6. Phase 2 — KMP Integration and Build Recovery
+
+Integrate the manually copied Kotlin source files into the existing KMP starter project.
+
+Requirements:
+
+- Preserve the official starter configuration wherever possible.
+- Preserve compatible existing dependency versions.
+- Do not perform unnecessary dependency upgrades.
+- Verify compatibility before introducing new dependencies.
+- Correct package declarations and imports.
+- Resolve duplicate implementations carefully.
+- Move platform-specific code into appropriate source sets.
+- Keep reusable business logic in commonMain.
+- Implement platform abstractions where necessary.
+- Preserve functional existing features.
+- Repair resource references.
+- Repair AndroidManifest configuration.
+- Repair application entry points.
+- Repair navigation.
+- Verify the Android application module is correctly configured.
+
+Use the existing package namespace when appropriate. The intended GuitarLab namespace is com.guitarlab.app, but avoid unnecessary package migrations if the existing configuration is already valid.
+
+Identify the actual Android application module rather than assuming its name is app, androidApp, or composeApp.
+
+Ensure Android Studio can recognize the Android application module and generate a valid Android App Run Configuration.
+
+## 7. Phase 3 — Establish a Working Baseline
+
+Use the existing Gradle Wrapper.
+
+On Windows, prefer gradlew.bat.
+
+First inspect the available Gradle tasks and identify the actual Android application module.
+
+Execute the appropriate equivalents of:
+
+- gradlew.bat projects
+- gradlew.bat tasks
+- gradlew.bat assembleDebug
+- Relevant unit test tasks
+- Relevant Android lint tasks
+
+Resolve compilation errors systematically.
+
+After each repair:
+
+1. Execute the relevant build or test.
+2. Inspect actual results.
+3. Fix remaining errors.
+4. Repeat until the baseline is successful or a genuine external blocker is identified.
+
+If an emulator is available:
+
+- Detect it using ADB.
+- Install the generated debug APK.
+- Launch the application.
+- Inspect Logcat.
+- Check for runtime crashes.
+- Perform an initial smoke test.
+
+Do not claim a successful build, installation, launch, or test unless it was actually executed successfully.
+
+Do not proceed to large-scale feature development while the baseline build remains broken.
+
+## 8. Phase 4 — Software Architecture
+
+Apply a pragmatic feature-first Clean Architecture using:
+
+- MVVM
+- Unidirectional Data Flow
+- Repository Pattern
+- Use Cases where appropriate
+- Kotlin Coroutines
+- StateFlow
+- Dependency Injection
+- Immutable UI State
+- Separation of Concerns
+- SOLID principles
+
+Preferred technologies, subject to compatibility verification:
+
+- Kotlin Multiplatform
+- Compose Multiplatform
+- Material 3
+- Koin
+- Room KMP
+- DataStore
+- Kotlinx Serialization
+- Kotlinx Datetime
+- Compose-compatible navigation
+
+Organize features logically:
+
+- onboarding
+- home
+- learning
+- practice
+- tuner
+- metronome
+- chords
+- fretboard
+- songs
+- eartraining
+- progress
+- achievements
+- settings
+
+Avoid unnecessary abstraction, premature modularization, and excessive architectural complexity.
+
+## 9. Phase 5 — GuitarLab Product Features
+
+Implement and improve the following features progressively.
+
+### Onboarding
+
+- No authentication.
+- Optional local learner profile.
+- Guitar experience assessment.
+- Learning goals.
+- Daily practice target.
+- Right-handed and left-handed preferences.
+- Skippable onboarding.
+
+### Home Dashboard
+
+- Continue learning.
+- Daily practice recommendations.
+- Learning progress.
+- Practice streak.
+- Quick access to musical tools.
+- Personalized offline recommendations.
+
+### Structured Learning Path
+
+Develop seven progressive learning levels:
+
+1. Guitar Foundations.
+2. Basic Chords.
+3. Rhythm and Strumming.
+4. Melody and Fingerstyle.
+5. Music Theory and Fretboard.
+6. Advanced Techniques.
+7. Improvisation and Musicality.
+
+Each lesson should contain:
+
+- Learning objectives.
+- Original educational explanations.
+- Visual examples.
+- Practical exercises.
+- Assessment criteria.
+- Common mistakes.
+- Completion requirements.
+- Prerequisites where appropriate.
+
+### Interactive Practice
+
+- Single-note recognition.
+- Pitch accuracy assessment.
+- Rhythm exercises.
+- Note duration assessment.
+- Real-time feedback.
+- Session summaries.
+- Adaptive difficulty.
+- Local practice history.
+
+### Guitar Tuner
+
+- Real microphone input.
+- Fundamental frequency detection.
+- YIN or MPM pitch detection.
+- Note identification.
+- Frequency in Hz.
+- Cents deviation.
+- Signal confidence.
+- Standard guitar tuning.
+- Alternative tunings.
+- Clear silence and insufficient-signal states.
+
+Never simulate microphone detection in production features.
+
+### Metronome
+
+- Adjustable BPM.
+- Multiple time signatures.
+- Beat accents.
+- Tap tempo.
+- Visual beat indicators.
+- Reliable audio timing.
+- Subdivisions where appropriate.
+
+### Chord Library
+
+- Searchable chord collection.
+- Chord diagrams.
+- Finger placement.
+- Alternative voicings.
+- Barre chords.
+- Left-handed diagrams.
+- Chord audio previews.
+- Chord progression exercises.
+
+### Fretboard Explorer
+
+- Interactive guitar fretboard.
+- Note identification.
+- Scale visualization.
+- Intervals.
+- Chord tones.
+- Fretboard memorization exercises.
+
+### Song Practice
+
+- Original or verified public-domain educational material.
+- Chord progressions.
+- Guitar tablature.
+- Adjustable practice tempo.
+- Section-based practice.
+- Looping exercises.
+
+### Ear Training
+
+- Interval recognition.
+- Note recognition.
+- Chord quality recognition.
+- Rhythm recognition.
+
+### Progress Tracking
+
+- Completed lessons.
+- Skill mastery.
+- Practice duration.
+- Accuracy trends.
+- Learning statistics.
+- Daily goals.
+- Achievements.
+
+### Offline Adaptive Coach
+
+Implement a deterministic local recommendation engine using:
+
+- Skill mastery.
+- Recent performance.
+- Repeated mistakes.
+- Practice frequency.
+- Spaced repetition.
+- Lesson prerequisites.
+
+Do not require external AI APIs.
+
+## 10. Audio Engineering
+
+Implement a reliable local audio-processing pipeline:
+
+Microphone → PCM Buffer → Preprocessing → Pitch Detection → Confidence Estimation → Temporal Smoothing → Assessment → UI Feedback.
+
+Use Android AudioRecord or another appropriate verified native Android audio API.
+
+Keep portable DSP logic in commonMain whenever practical.
+
+Consider:
+
+- Sample rates of 44.1 kHz or 48 kHz.
+- Appropriate analysis window sizes.
+- RMS and silence detection.
+- Noise handling.
+- Harmonic ambiguity.
+- Octave errors.
+- Frequency interpolation.
+- Stable pitch estimation.
+- Microphone lifecycle management.
+- Runtime microphone permissions.
+- Efficient memory usage.
+- Low-latency processing.
+
+Implement chord recognition incrementally.
+
+Start with validated single-note detection before introducing complex polyphonic recognition.
+
+Do not introduce unverified machine learning models or claim unsupported recognition accuracy.
+
+Treat the following as engineering targets, not measured results:
+
+- Tuner accuracy within approximately ±5 cents under defined test conditions.
+- Pitch detection accuracy of at least 95% on an appropriate validation dataset.
+- Real-time feedback latency below approximately 150 ms at P95 where hardware permits.
+
+Measure and document actual performance.
+
+## 11. Offline Database and Content
+
+Implement local persistence for:
+
+- Learner preferences.
+- Lessons.
+- Exercises.
+- Skill mastery.
+- Lesson progress.
+- Practice sessions.
+- Assessment results.
+- Chord definitions.
+- Songs.
+- Achievements.
+- Daily activity.
+- Content versions.
+
+Requirements:
+
+- Versioned database schema.
+- Safe migrations.
+- Idempotent initial content seeding.
+- Preserve existing user progress.
+- Bundled educational content.
+- No network dependency.
+- Local data export and import.
+- Confirmed reset operations.
+
+Use original educational content informed by reputable music education references, including JustinGuitar, Open Music Theory, Berklee educational resources, and musictheory.net.
+
+Do not reproduce copyrighted course material, commercial song tablature, or proprietary educational content without permission.
+
+## 12. UI/UX Design System
+
+Create a premium, modern, consistent music-learning interface.
+
+Preferred visual direction:
+
+- Background: #0B0F14
+- Surface: #151B23
+- Primary accent: #34D399
+- Secondary accent: #818CF8
+
+Use Material 3 components and accessible semantic colors.
+
+Primary navigation:
+
+- Beranda
+- Belajar
+- Latihan
+- Alat
+- Progres
+
+Requirements:
+
+- Responsive layouts.
+- Dark and light themes where practical.
+- Consistent spacing and typography.
+- Accessible touch targets.
+- Screen reader support.
+- Clear loading, empty, and error states.
+- Smooth but purposeful animations.
+- Indonesian-first localization.
+- English localization support.
+- No nonfunctional buttons.
+- No misleading placeholder statistics.
+
+Preserve existing high-quality UI implementations when available.
+
+## 13. Engineering Documentation
+
+Create or update:
+
+- AGENTS.md
+- README.md
+- docs/PRD.md
+- docs/SRS.md
+- docs/ARCHITECTURE.md
+- docs/CODEBASE_AUDIT.md
+- docs/USE_CASES.md
+- docs/UML.md
+- docs/ERD.md
+- docs/DATA_DICTIONARY.md
+- docs/CURRICULUM.md
+- docs/INSTRUCTIONAL_DESIGN.md
+- docs/AUDIO_ENGINE.md
+- docs/DSP_ALGORITHMS.md
+- docs/ML_DESIGN.md
+- docs/DESIGN_SYSTEM.md
+- docs/TEST_PLAN.md
+- docs/SECURITY.md
+- docs/ACCESSIBILITY.md
+- docs/ROADMAP.md
+- docs/BACKLOG.md
+- docs/IMPLEMENTATION_STATUS.md
+- docs/REFERENCES.md
+- docs/THIRD_PARTY_LICENSES.md
+- docs/adr/
+
+Use Mermaid diagrams where appropriate.
+
+Documentation must reflect the actual implementation, not merely the intended architecture.
+
+Keep planned features clearly separated from implemented and verified features.
+
+## 14. Testing and Quality Assurance
+
+Implement relevant tests for:
+
+- Domain logic.
+- Pitch detection.
+- Frequency-to-note conversion.
+- Cents calculations.
+- Silence detection.
+- Rhythm assessment.
+- Practice scoring.
+- Adaptive recommendations.
+- Database operations.
+- Database migrations.
+- Content validation.
+- Navigation.
+- Compose UI.
+- Offline functionality.
+
+Test DSP using deterministic synthetic signals and appropriately licensed real guitar recordings when available.
+
+Use the Android emulator for UI, navigation, persistence, and smoke testing.
+
+Use physical Android devices for final microphone, audio latency, and real-world tuner validation.
+
+Do not fabricate test results.
+
+## 15. Security and Privacy
+
+- No authentication.
+- No cloud storage.
+- No remote analytics.
+- No tracking SDKs.
+- No unnecessary Android permissions.
+- Request microphone permission only when required.
+- Process microphone input locally.
+- Do not retain raw microphone recordings by default.
+- Avoid sensitive information in logs.
+- Avoid unnecessary INTERNET permission.
+- Verify the merged release AndroidManifest.
+
+## 16. Autonomous Development Workflow
+
+Execute the following continuous workflow:
+
+1. Inspect.
+2. Audit.
+3. Prioritize.
+4. Implement.
+5. Build.
+6. Test.
+7. Fix.
+8. Verify.
+9. Document.
+10. Continue to the next prioritized task.
+
+Do not stop after writing another plan.
+
+Do not ask unnecessary design questions when a reasonable engineering decision can be made.
+
+Do not delete existing implementations without first inspecting their functionality.
+
+Do not overwrite unrelated user changes.
+
+Do not push to remote repositories without explicit permission.
+
+Do not perform destructive operating system operations.
+
+If the session approaches its execution or context limit, update AGENTS.md, BACKLOG.md, and IMPLEMENTATION_STATUS.md so that another Codex session can resume without losing progress.
+
+## 17. Implementation Priority
+
+Follow this order:
+
+P0 — Workspace verification and existing code audit.
+
+P1 — Integration of copied Kotlin source files.
+
+P2 — Gradle synchronization and successful Android baseline build.
+
+P3 — Application launch and runtime stability.
+
+P4 — Architecture, navigation, design system, and local persistence.
+
+P5 — Onboarding, dashboard, and learning curriculum.
+
+P6 — Tuner, metronome, chord library, and fretboard.
+
+P7 — Interactive practice and assessment.
+
+P8 — Progress tracking and offline adaptive learning.
+
+P9 — Advanced features, accessibility, optimization, and production hardening.
+
+Preserve features that are already functional instead of rebuilding them.
+
+## 18. Definition of Done
+
+A feature is considered complete only when:
+
+- Actual source code exists.
+- The relevant code compiles.
+- The feature is integrated into the application.
+- User interactions work.
+- Error states are handled.
+- Relevant tests pass.
+- Offline requirements are respected.
+- Documentation is updated.
+- Remaining limitations are explicitly recorded.
+
+## 19. Session Reporting
+
+At the end of each development session, report in Bahasa Indonesia:
+
+1. Ringkasan kondisi proyek.
+2. Hasil audit kode.
+3. Masalah yang ditemukan.
+4. Masalah yang berhasil diperbaiki.
+5. Berkas yang dibuat.
+6. Berkas yang diubah.
+7. Fitur yang berhasil diimplementasikan.
+8. Hasil build aktual.
+9. Hasil pengujian aktual.
+10. Hasil pengujian emulator, jika tersedia.
+11. Lokasi APK, jika berhasil dibuat.
+12. Kendala yang masih tersisa.
+13. Prioritas pengerjaan berikutnya.
+
+Clearly distinguish between implemented, compiled, tested, verified, planned, and blocked functionality.
+
+## 20. Final Instruction
+
+The existing Android Studio Kotlin Multiplatform starter project and manually copied Kotlin source files are the starting point.
+
+Inspect the actual workspace immediately.
+
+Integrate the existing source code.
+
+Repair all critical build issues.
+
+Establish a successful Android baseline.
+
+Continue implementing GuitarLab according to the prioritized roadmap.
+
+Do not merely describe what should be done.
+
+Perform actual engineering work.
+
+START NOW.
